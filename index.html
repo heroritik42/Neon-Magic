@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>3D Gesture Particles</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="overlay">
+  <h1>✨ Gesture Particle System</h1>
+  <p>🖐 Show hand to control particles</p>
+  <p>🖐 Open hand	Magnetic attraction ON</p>
+  <p>✊ Closed hand	Magnetic attraction OFF</p>
+  <p>☝️ One finger	Color cycle</p>
+  <p>✌️ Two fingers	Change shape</p>
+  <p>👋 Fast hand move	Fireworks burst</p>
+  <p>👋 Fast hand move	Fireworks burst</p>
+  <div class="credit">
+    Developed by <b>Hero Ritik</b> |
+    IG: hacker_attitude42
+  </div>
+</div>
+
+<video id="webcam" autoplay playsinline></video>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.0"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
